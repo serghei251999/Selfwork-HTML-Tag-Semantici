@@ -1,0 +1,76 @@
+/* Font base */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #321111; /* background-color */
+}
+
+/* Titoli */
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #0077cc; /* colore personalizzato */
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: rgb(52, 160, 196);
+    padding: 5px;
+}
+
+/* Hover richiesto */
+nav a:hover {
+    background-color: blue;
+    color: rgb(188, 89, 89);
+}
+
+/* Sezione principale */
+main {
+    padding: 20px;
+
+    /* background-image */
+    background-image: url("sfondo.jpg");
+    background-size: cover;
+}
+
+/* Articoli */
+article {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Hover sugli articoli */
+article:hover {
+    background-color: lightyellow;
+}
+
+/* Aside */
+aside {
+    background-color: #dddddd;
+    padding: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
